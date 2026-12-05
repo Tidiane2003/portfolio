@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cheikh Tidiane Mbow · Web & Mobile Developer</title>
+<meta name="description" content="Cheikh Tidiane Mbow, Web & Mobile Developer based in Dakar. Cybersecurity, networking, React, Flutter, Node.js. Portfolio, projects and CV.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cheikh Tidiane Mbow · Web & Mobile Developer">
+<meta property="og:description" content="Modern, secure web and mobile applications. Cybersecurity and networking foundations. Based in Dakar, Senegal.">
+<meta property="og:url" content="https://portfoliopersonnel.netlify.app">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;800&family=Mrs+Saint+Delafield&display=swap">
+<link rel="canonical" href="https://portfoliopersonnel.netlify.app/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141414">
+<meta property="og:image" content="https://portfoliopersonnel.netlify.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cheikh Tidiane Mbow","jobTitle":"Web & Mobile Developer","url":"https://portfoliopersonnel.netlify.app/","address":{"@type":"PostalAddress","addressLocality":"Dakar","addressCountry":"SN"},"sameAs":["https://github.com/Tidiane2003","https://linkedin.com/in/cheikh-tidiane-mbow20066034b"]}</script>
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>
+/* Layout: one dark rounded stage card holds a giant syllable-split title between two grayscale portraits; every section below reuses the same black, white and orange accent and a cyan second accent. */
+:root {
+  --page: #141414;
+  --ink: #0a0a0a;
+  --ink-2: #161616;
+  --paper: #ffffff;
+  --mute: rgba(255, 255, 255, .72);
+  --dim: rgba(255, 255, 255, .5);
+  --line: rgba(255, 255, 255, .14);
+  --accent: #ff6a2b;
+  --accent-2: #22d3ee;
+  --display: "Montserrat", "Gotham", "Poppins", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --script: "Mrs Saint Delafield", "Allura", cursive;
+  --img-about: url("assets/portrait.jpg");
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { color-scheme: dark; }
+body {
+  background: var(--page);
+  color: var(--paper);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.55;
+  padding-block: 24px 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
+.wrap { max-width: 1180px; margin: 0 auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Hero card ---------- */
+.card {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  aspect-ratio: 1.62;
+  min-height: 520px;
+  background: var(--ink);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .55);
+  --fs: 10cqw; --tx: 31cqw; --ty: 8.4cqw;
+  --o2: .9em; --o3: 2.2em; --o4: 2.2em;
+}
+.card[data-lang="fr"] { --fs: 8.4cqw; --tx: 27cqw; --o2: .55em; --o3: 1.25em; --o4: 1.25em; }
+.spot {
+  position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(62% 72% at 100% 0%, rgba(255, 255, 255, .27), rgba(255, 255, 255, 0) 62%);
+  animation: breathe 7s ease-in-out infinite alternate;
+}
+@keyframes breathe { from { opacity: .7; } to { opacity: 1; } }
+
+.bar {
+  position: absolute; left: 0; right: 0; top: 2.2cqw; z-index: 6;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+  padding-inline: 4.4cqw;
+}
+.hire {
+  justify-self: start; min-height: 44px; display: inline-flex; align-items: center; gap: .8em;
+  font-size: clamp(11px, 1.1cqw, 14px); font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+}
+.hire::before { content: ""; width: 0; height: 0; border-left: 7px solid var(--accent-2); border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+.hire:hover { color: var(--accent-2); }
+.lang { display: flex; align-items: center; gap: 2px; font-size: clamp(11px, 1.05cqw, 13px); font-weight: 600; letter-spacing: .12em; }
+.lang button { min-width: 44px; min-height: 44px; opacity: .4; transition: opacity .2s; }
+.lang button[aria-pressed="true"] { opacity: 1; }
+.lang button:hover { opacity: 1; }
+.lang span { opacity: .3; }
+.dots {
+  justify-self: end; width: 56px; height: 44px; display: grid; place-items: center;
+}
+.dots img { width: 52px; height: auto; display: block; transition: transform .25s ease, filter .25s ease; }
+.dots:hover img, .dots:focus-visible img { transform: translateY(-2px) rotate(-4deg) scale(1.1); filter: drop-shadow(0 0 8px rgba(34, 211, 238, .6)); }
+.dots i {
+  width: 18px; height: 18px;
+  background: radial-gradient(circle, #fff 1.6px, transparent 2.1px) 0 0 / 6px 6px;
+}
+.dots:hover i { filter: drop-shadow(0 0 4px rgba(255, 255, 255, .8)); }
+
+.slide { position: absolute; inset: 0; z-index: 2; transition: opacity .5s ease, transform .5s ease, visibility .5s; }
+.card[data-slide="1"] .s2, .card[data-slide="2"] .s1 { opacity: 0; visibility: hidden; transform: translateY(1.6cqw); pointer-events: none; }
+
+/* Title */
+.title {
+  position: absolute; left: var(--tx); top: var(--ty); margin: 0; z-index: 3;
+  font-family: var(--display); font-weight: 800; font-size: var(--fs);
+  line-height: .9; letter-spacing: -.02em; text-transform: uppercase; color: var(--paper);
+}
+.ln { display: block; overflow: hidden; white-space: nowrap; padding-top: .24em; margin-top: -.2em; padding-bottom: .02em; }
+.ln .t { display: inline-block; animation: rise .9s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i) * .09s + .1s); }
+.l2 { margin-left: var(--o2); }
+.l3 { margin-left: calc(var(--o3) - .36em); }
+.l4 { margin-left: var(--o4); }
+.sq { display: inline-block; width: .22em; height: .22em; margin-right: .14em; background: var(--accent); vertical-align: top; margin-top: .16em; }
+@keyframes rise { from { transform: translateY(105%); } to { transform: none; } }
+.sigwrap { position: absolute; left: calc(var(--o3) - .98em); top: 1.72em; width: 0; height: 0; }
+.sig {
+  position: absolute; left: 0; top: 0; white-space: nowrap;
+  font-family: var(--script); font-weight: 400; text-transform: none; letter-spacing: 0;
+  font-size: .56em; line-height: 1; color: var(--accent);
+  transform-origin: 0 0; transform: rotate(-90deg) translateX(-100%);
+  animation: sign 1.7s cubic-bezier(.4, 0, .2, 1) .9s both;
+}
+@keyframes sign { from { clip-path: inset(-30% 100% -30% -5%); } to { clip-path: inset(-30% -5% -30% -5%); } }
+
+/* Hero art */
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+.art { position: absolute; z-index: 0; left: 46cqw; top: 4.5cqw; width: 52cqw; height: 52cqw; pointer-events: none; animation: fade 1.2s ease .3s both;
+  transform: translate(calc(var(--mx, 0) * -.8cqw), calc(var(--my, 0) * -.8cqw)); }
+.art svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.art text { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 13px; letter-spacing: .26em; fill: #fff; fill-opacity: .72; }
+.art text.core { font-size: 22px; letter-spacing: 0; font-weight: 800; fill: var(--accent-2); fill-opacity: 1; }
+.s1::before, .s1::after { content: ""; position: absolute; z-index: 0; border-radius: 50%; pointer-events: none; }
+.s1::before { left: -11cqw; bottom: -13cqw; width: 36cqw; height: 36cqw; border: 1px dashed rgba(255, 255, 255, .14); }
+.s1::after { left: -5cqw; bottom: -7cqw; width: 24cqw; height: 24cqw; border: 1px solid rgba(34, 211, 238, .22); }
+.orb { transform-origin: 300px 300px; animation: spin var(--d) linear infinite; }
+.orb.rev { animation-direction: reverse; }
+.lab { transform-box: fill-box; transform-origin: center; animation: spin var(--d) linear infinite reverse; }
+.orb.rev .lab { animation-direction: normal; }
+
+/* Contact block + side */
+.contact { position: absolute; left: 4.4cqw; bottom: 2.6cqw; z-index: 6; font-size: clamp(10px, 1cqw, 13px); line-height: 1.5; }
+.contact dl { margin: 0 0 2cqw; display: grid; gap: .9cqw; }
+.contact dt { color: var(--dim); font-size: .92em; }
+.contact dd { margin: 0; font-weight: 600; }
+.contact a { text-decoration: none; }
+.contact a:hover { color: var(--accent-2); }
+.soc { display: flex; align-items: center; gap: 4px; }
+.soc a, .share { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.soc svg { width: 18px; height: 18px; }
+.soc a:hover, .share:hover { color: var(--accent-2); }
+.share { gap: .8em; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .96em; padding-left: 4px; }
+.share::before { content: ""; width: 2.6cqw; max-width: 36px; height: 1px; background: currentColor; }
+
+.side { position: absolute; right: 3.4cqw; top: 0; bottom: 0; z-index: 5; pointer-events: none; }
+.side > * { pointer-events: auto; }
+.side-home { position: absolute; right: 0; top: 50%; transform: translateY(-50%); writing-mode: vertical-rl; font-size: clamp(10px, .95cqw, 12px); font-weight: 600; letter-spacing: .24em; text-transform: uppercase; }
+.pager { position: absolute; right: -8px; bottom: 3cqw; display: flex; flex-direction: column; align-items: center; gap: .4cqw; }
+.pager button { writing-mode: vertical-rl; min-width: 44px; min-height: 44px; display: grid; place-items: center; font-size: clamp(10px, .95cqw, 12px); font-weight: 600; letter-spacing: .16em; opacity: .55; }
+.pager button[aria-current="true"] { opacity: 1; color: var(--accent-2); }
+.pager button:hover { opacity: 1; }
+.pg-line { width: 1px; height: 7cqw; background: var(--paper); opacity: .8; }
+
+/* Slide 2: about preview */
+.about-t { position: absolute; left: 31cqw; top: 8.4cqw; margin: 0; font-family: var(--display); font-weight: 800; font-size: 7.6cqw; line-height: .95; letter-spacing: -.02em; text-transform: uppercase; }
+.about-t span { display: block; }
+.about-p { position: absolute; left: 31cqw; top: 27cqw; width: 36cqw; margin: 0; font-size: clamp(13px, 1.38cqw, 18px); line-height: 1.6; color: var(--mute); }
+.chips { position: absolute; left: 31cqw; top: 27cqw; margin: 0; padding: 0; list-style: none; display: flex; gap: 10px; flex-wrap: wrap; width: 40cqw; }
+.chips li { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: clamp(11px, 1.05cqw, 13px); font-weight: 600; letter-spacing: .04em; }
+.more { position: absolute; left: 31cqw; top: 35cqw; min-height: 44px; display: inline-flex; align-items: center; gap: .7em; text-decoration: none; font-size: clamp(11px, 1.05cqw, 13px); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.more svg { width: 14px; height: 14px; }
+.more:hover { color: var(--accent-2); }
+.arch { position: absolute; left: 68cqw; top: 7cqw; width: 22cqw; height: 31cqw; background: var(--accent); color: #0a0a0a; text-align: center; overflow: hidden; border-radius: 50% 50% 46% 46% / 42% 42% 30% 30%; }
+.arch::before { content: ""; position: absolute; left: 50%; top: 2.6cqw; width: .7cqw; height: .7cqw; margin-left: -.35cqw; background: #0a0a0a; border-radius: 50%; }
+.arch-k { display: block; margin-top: 5.4cqw; font-size: clamp(9px, .9cqw, 12px); font-weight: 700; letter-spacing: .5em; text-indent: .5em; text-transform: uppercase; }
+.arch-c { display: block; margin-top: .9cqw; font-size: clamp(10px, 1.05cqw, 14px); font-weight: 500; }
+.arch-ph { position: absolute; left: 0; right: 0; bottom: 0; height: 62%; background: var(--img-about) center 20% / cover no-repeat; border-radius: 50% 50% 46% 46% / 40% 40% 30% 30%; }
+
+/* Menu overlay */
+.menu { position: absolute; inset: 0; z-index: 20; background: rgba(10, 10, 10, .97); display: grid; align-content: center; padding: 6cqw 4.4cqw; }
+.menu-close { position: absolute; top: 2.2cqw; right: 4.4cqw; width: 44px; height: 44px; display: grid; place-items: center; }
+.menu-close svg { width: 20px; height: 20px; stroke: #fff; stroke-width: 2; }
+.menu-close:hover svg { stroke: var(--accent-2); }
+.mi { display: flex; align-items: center; gap: .5em; width: fit-content; min-height: 44px; font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: -.02em; font-size: clamp(22px, 5.4cqw, 64px); line-height: 1.12; text-align: left; }
+.mi::before { content: ""; width: .2em; height: .2em; background: var(--accent-2); transform: scale(0); transition: transform .2s; }
+.mi:hover::before, .mi:focus-visible::before { transform: scale(1); }
+.mi:hover { color: var(--paper); }
+
+/* ---------- Sections ---------- */
+.blk { padding-block: clamp(56px, 9vw, 112px); border-top: 1px solid var(--line); margin-top: clamp(40px, 6vw, 80px); }
+.blk:first-of-type { margin-top: clamp(40px, 6vw, 80px); }
+.h2 { font-family: var(--display); font-weight: 800; font-size: clamp(34px, 6.2vw, 76px); line-height: .95; letter-spacing: -.02em; text-transform: uppercase; margin: 0 0 clamp(24px, 4vw, 48px); text-wrap: balance; }
+.h2 i { display: inline-block; width: .2em; height: .2em; background: var(--accent); margin-right: .16em; vertical-align: .06em; }
+.lead { font-size: clamp(18px, 2vw, 26px); line-height: 1.5; max-width: 34em; margin: 0 0 32px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: clamp(28px, 5vw, 64px); }
+.grid2 > * { min-width: 0; }
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--dim); margin: 0 0 14px; }
+.plain { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; color: var(--mute); max-width: 36em; }
+.plain li { padding-left: 22px; position: relative; }
+.plain li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; background: var(--accent); }
+
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.sk { background: var(--ink); padding: 28px 26px 30px; position: relative; min-width: 0; }
+.sk::after { content: ""; position: absolute; left: 26px; right: 26px; bottom: 0; height: 3px; background: var(--accent-2); transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
+.sk:hover::after { transform: scaleX(1); }
+.sk h3 { margin: 0 0 16px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+.sk ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.sk li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 14px; }
+
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 20px; }
+.win { background: var(--ink-2); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.win-bar { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.win-bar i { width: 10px; height: 10px; border-radius: 50%; background: rgba(255, 255, 255, .22); }
+.win-bar i:first-child { background: var(--accent-2); }
+.win-bar span { margin-left: 8px; font-size: 12px; color: var(--dim); letter-spacing: .04em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.win-body { padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.win-meta { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.win h3 { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.08; letter-spacing: -.01em; text-transform: uppercase; }
+.win p.sum { margin: 0; color: var(--mute); }
+.tags { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+.tags li { font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; color: var(--mute); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6em; min-height: 44px; padding: 0 22px; border: 1px solid var(--paper); border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; transition: background .2s, color .2s, border-color .2s; }
+.btn:hover { background: var(--paper); color: var(--ink); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #0a0a0a; }
+.btn.primary:hover { background: var(--paper); border-color: var(--paper); }
+.card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+
+.modal { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: rgba(0, 0, 0, .74); padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.modal .win { width: min(100%, 720px); max-height: 100%; }
+.modal .win-body { overflow: auto; }
+.modal .win-bar { justify-content: flex-start; }
+.modal .x { margin-left: auto; min-width: 44px; min-height: 44px; margin-block: -10px; margin-right: -12px; display: grid; place-items: center; }
+.modal .x svg { width: 16px; height: 16px; stroke: #fff; stroke-width: 2; }
+
+.tl { list-style: none; margin: 0; padding: 0 0 0 28px; border-left: 1px solid var(--line); }
+.tl li { position: relative; padding: 0 0 30px; }
+.tl li::before { content: ""; position: absolute; left: -34px; top: .45em; width: 11px; height: 11px; background: var(--accent-2); }
+.tl .when { margin: 0 0 4px; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.tl h3 { margin: 0 0 2px; font-size: 18px; font-weight: 600; line-height: 1.3; }
+.tl .org { margin: 0 0 8px; color: var(--mute); font-size: 14px; }
+.tl .desc { margin: 0; color: var(--mute); font-size: 15px; max-width: 36em; }
+
+.huge { font-family: var(--display); font-weight: 800; font-size: clamp(44px, 11vw, 150px); line-height: .9; letter-spacing: -.03em; text-transform: uppercase; margin: 0 0 clamp(32px, 5vw, 56px); text-wrap: balance; }
+.huge i { display: inline-block; width: .16em; height: .16em; background: var(--accent-2); margin-left: .06em; }
+.rows { display: grid; gap: 0; border-top: 1px solid var(--line); margin-bottom: 28px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.row .k { font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); width: 100%; }
+.row .v { font-size: clamp(16px, 2vw, 20px); font-weight: 500; overflow-wrap: anywhere; user-select: all; }
+.mini { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.mini:hover { border-color: var(--accent-2); color: var(--accent-2); }
+.plinks { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.cv { margin-top: 32px; }
+.cv-btn { border-color: var(--accent-2); }
+.cv-btn svg { width: 14px; height: 14px; }
+.cv-btn:hover { background: var(--accent-2); border-color: var(--accent-2); color: #0a0a0a; }
+.links { display: flex; flex-wrap: wrap; gap: 10px; }
+.form { display: grid; gap: 22px; align-content: start; }
+.field { display: grid; gap: 6px; }
+.field label { font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.field input, .field textarea { width: 100%; background: transparent; color: var(--paper); border: 0; border-bottom: 1px solid var(--line); padding: 10px 0; font: inherit; font-size: 17px; border-radius: 0; resize: vertical; }
+.field input:focus, .field textarea:focus { outline: 0; border-bottom-color: var(--accent); box-shadow: 0 1px 0 var(--accent); }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.hint { margin: 0; font-size: 13px; color: var(--dim); max-width: 34em; }
+
+.foot { border-top: 1px solid var(--line); padding-block: 28px max(28px, env(safe-area-inset-bottom, 0px)); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--dim); }
+.toast { position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 60; background: var(--paper); color: #0a0a0a; padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 600; max-width: calc(100% - 32px); text-align: center; }
+
+/* ---------- Narrow ---------- */
+@media (max-width: 720px) {
+  .card { aspect-ratio: 9 / 15.5; min-height: 0; --fs: 17.5cqw; --tx: 9cqw; --ty: 22cqw; --o2: .5em; --o3: 1.05em; --o4: 1.05em; }
+  .card[data-lang="fr"] { --fs: 14.5cqw; --tx: 9cqw; --o2: .4em; --o3: .85em; --o4: .85em; }
+  .bar { top: 2cqw; padding-inline: 3cqw; }
+  .art { left: 6cqw; top: 58cqw; width: 88cqw; height: 88cqw; }
+  .s1::before, .s1::after { display: none; }
+  .contact { left: 5cqw; bottom: 3cqw; font-size: 12px; }
+  .contact dl { margin-bottom: 4cqw; }
+  .side { right: 0; top: auto; bottom: 3cqw; left: auto; width: auto; height: 44px; }
+  .side-home { display: none; }
+  .pager { position: static; flex-direction: row; right: auto; margin-right: 4cqw; gap: 2px; }
+  .pager button { writing-mode: horizontal-tb; font-size: 12px; }
+  .pg-line { width: 24px; height: 1px; }
+  .about-t { left: 9cqw; top: 22cqw; font-size: 14cqw; }
+    .chips { left: 9cqw; top: 60cqw; width: 82cqw; }
+  .more { left: 9cqw; top: 88cqw; font-size: 12px; }
+  .arch { display: none; }
+  .menu { padding: 16cqw 7cqw 8cqw; }
+  .menu-close { top: 2cqw; right: 3cqw; }
+  .mi { font-size: clamp(26px, 9cqw, 44px); }
+}
+
+  .skip { position: absolute; left: -999px; }
+.skip:focus { left: 16px; top: 8px; z-index: 99; background: #fff; color: #000; padding: 8px 14px; }
+body.locked { overflow: hidden; }
+.field [aria-invalid="true"] { border-bottom-color: #f87171; }
+@media (max-width: 720px) { .side { bottom: calc(3cqw + 52px); right: 3cqw; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .orb, .lab { animation: none !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#about">Skip to content</a>
+<noscript><p>Cheikh Tidiane Mbow, Web &amp; Mobile Developer, Dakar. Contact: mbowtidiane013@gmail.com</p></noscript>
+<main class="wrap">
+  <section class="card" id="home" data-slide="1" data-lang="en" aria-label="Home">
+    <div class="spot"></div>
+
+    <header class="bar">
+      <button class="hire" type="button" id="hireBtn"><span data-i18n="hire">Hire me</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-l="en" aria-pressed="true">EN</button><span aria-hidden="true">|</span><button type="button" data-l="fr" aria-pressed="false">FR</button>
+      </div>
+      <button class="dots" type="button" id="menuBtn" aria-haspopup="true" aria-label="Menu"><img alt="" src="assets/menu.png"></button>
+    </header>
+
+    <div class="slide s1" id="slide1">
+      <div class="art" aria-hidden="true"><svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" focusable="false">
+<defs>
+<radialGradient id="gCore"><stop offset="0" style="stop-color:var(--accent)" stop-opacity=".95"/><stop offset=".55" style="stop-color:var(--accent)" stop-opacity=".28"/><stop offset="1" style="stop-color:var(--accent)" stop-opacity="0"/></radialGradient>
+<radialGradient id="gCy"><stop offset="0" style="stop-color:var(--accent-2)" stop-opacity=".3"/><stop offset="1" style="stop-color:var(--accent-2)" stop-opacity="0"/></radialGradient>
+<radialGradient id="gFade"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+<mask id="mFade"><rect width="600" height="600" fill="url(#gFade)"/></mask>
+<pattern id="pDots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#fff" fill-opacity=".34"/></pattern>
+</defs>
+<rect width="600" height="600" fill="url(#pDots)" mask="url(#mFade)"/>
+<circle cx="470" cy="130" r="150" fill="url(#gCy)"/>
+<circle cx="300" cy="300" r="190" fill="url(#gCore)"/>
+<g fill="none" stroke="#fff">
+<circle cx="300" cy="300" r="110" stroke-opacity=".16"/>
+<circle cx="300" cy="300" r="180" stroke-opacity=".13" stroke-dasharray="2 7"/>
+<circle cx="300" cy="300" r="250" stroke-opacity=".12"/>
+<circle cx="300" cy="300" r="292" stroke-opacity=".22"/>
+<path d="M300 8V592M8 300H592" stroke-opacity=".07"/>
+<path d="M592.0 300.0L578.0 300.0M591.6 315.3L586.6 315.0M590.4 330.5L585.4 330.0M588.4 345.7L583.5 344.9M585.6 360.7L580.7 359.7M582.1 375.6L573.4 373.2M577.7 390.2L573.0 388.7M572.6 404.6L567.9 402.9M566.8 418.8L562.2 416.7M560.2 432.6L555.7 430.3M552.9 446.0L540.8 439.0M544.9 459.0L540.7 456.3M536.2 471.6L532.2 468.7M526.9 483.8L523.0 480.6M517.0 495.4L513.3 492.0M506.5 506.5L500.1 500.1M495.4 517.0L492.0 513.3M483.8 526.9L480.6 523.0M471.6 536.2L468.7 532.2M459.0 544.9L456.3 540.7M446.0 552.9L439.0 540.8M432.6 560.2L430.3 555.7M418.8 566.8L416.7 562.2M404.6 572.6L402.9 567.9M390.2 577.7L388.7 573.0M375.6 582.1L373.2 573.4M360.7 585.6L359.7 580.7M345.7 588.4L344.9 583.5M330.5 590.4L330.0 585.4M315.3 591.6L315.0 586.6M300.0 592.0L300.0 578.0M284.7 591.6L285.0 586.6M269.5 590.4L270.0 585.4M254.3 588.4L255.1 583.5M239.3 585.6L240.3 580.7M224.4 582.1L226.8 573.4M209.8 577.7L211.3 573.0M195.4 572.6L197.1 567.9M181.2 566.8L183.3 562.2M167.4 560.2L169.7 555.7M154.0 552.9L161.0 540.8M141.0 544.9L143.7 540.7M128.4 536.2L131.3 532.2M116.2 526.9L119.4 523.0M104.6 517.0L108.0 513.3M93.5 506.5L99.9 500.1M83.0 495.4L86.7 492.0M73.1 483.8L77.0 480.6M63.8 471.6L67.8 468.7M55.1 459.0L59.3 456.3M47.1 446.0L59.2 439.0M39.8 432.6L44.3 430.3M33.2 418.8L37.8 416.7M27.4 404.6L32.1 402.9M22.3 390.2L27.0 388.7M17.9 375.6L26.6 373.2M14.4 360.7L19.3 359.7M11.6 345.7L16.5 344.9M9.6 330.5L14.6 330.0M8.4 315.3L13.4 315.0M8.0 300.0L22.0 300.0M8.4 284.7L13.4 285.0M9.6 269.5L14.6 270.0M11.6 254.3L16.5 255.1M14.4 239.3L19.3 240.3M17.9 224.4L26.6 226.8M22.3 209.8L27.0 211.3M27.4 195.4L32.1 197.1M33.2 181.2L37.8 183.3M39.8 167.4L44.3 169.7M47.1 154.0L59.2 161.0M55.1 141.0L59.3 143.7M63.8 128.4L67.8 131.3M73.1 116.2L77.0 119.4M83.0 104.6L86.7 108.0M93.5 93.5L99.9 99.9M104.6 83.0L108.0 86.7M116.2 73.1L119.4 77.0M128.4 63.8L131.3 67.8M141.0 55.1L143.7 59.3M154.0 47.1L161.0 59.2M167.4 39.8L169.7 44.3M181.2 33.2L183.3 37.8M195.4 27.4L197.1 32.1M209.8 22.3L211.3 27.0M224.4 17.9L226.8 26.6M239.3 14.4L240.3 19.3M254.3 11.6L255.1 16.5M269.5 9.6L270.0 14.6M284.7 8.4L285.0 13.4M300.0 8.0L300.0 22.0M315.3 8.4L315.0 13.4M330.5 9.6L330.0 14.6M345.7 11.6L344.9 16.5M360.7 14.4L359.7 19.3M375.6 17.9L373.2 26.6M390.2 22.3L388.7 27.0M404.6 27.4L402.9 32.1M418.8 33.2L416.7 37.8M432.6 39.8L430.3 44.3M446.0 47.1L439.0 59.2M459.0 55.1L456.3 59.3M471.6 63.8L468.7 67.8M483.8 73.1L480.6 77.0M495.4 83.0L492.0 86.7M506.5 93.5L500.1 99.9M517.0 104.6L513.3 108.0M526.9 116.2L523.0 119.4M536.2 128.4L532.2 131.3M544.9 141.0L540.7 143.7M552.9 154.0L540.8 161.0M560.2 167.4L555.7 169.7M566.8 181.2L562.2 183.3M572.6 195.4L567.9 197.1M577.7 209.8L573.0 211.3M582.1 224.4L573.4 226.8M585.6 239.3L580.7 240.3M588.4 254.3L583.5 255.1M590.4 269.5L585.4 270.0M591.6 284.7L586.6 285.0" stroke-opacity=".3"/>
+</g>
+<g class="orb" style="--d:46s"><circle cx="395.3" cy="355.0" r="6" fill="var(--accent-2)"/><circle cx="395.3" cy="355.0" r="13" fill="none" stroke="var(--accent-2)" stroke-opacity=".35"/><g class="lab"><text x="415.3" y="360.0">WEB</text></g></g>
+<g class="orb rev" style="--d:70s"><circle cx="136.9" cy="223.9" r="7" fill="var(--accent)"/><circle cx="136.9" cy="223.9" r="14" fill="none" stroke="var(--accent)" stroke-opacity=".35"/><g class="lab"><text x="156.9" y="228.9">MOBILE</text></g></g>
+<g class="orb" style="--d:110s"><circle cx="182.6" cy="520.7" r="6" fill="#fff"/><circle cx="182.6" cy="520.7" r="13" fill="none" stroke="#fff" stroke-opacity=".35"/><g class="lab"><text x="202.6" y="525.7">CYBER</text></g></g>
+<g class="orb" style="--d:110s"><circle cx="443.4" cy="95.2" r="5" fill="var(--accent-2)"/><circle cx="443.4" cy="95.2" r="12" fill="none" stroke="var(--accent-2)" stroke-opacity=".35"/><g class="lab"><text x="463.4" y="100.2">NETWORK</text></g></g>
+<circle cx="300" cy="300" r="40" fill="#0a0a0a" stroke="var(--accent)" stroke-width="1.6"/>
+<text class="core" x="300" y="309" text-anchor="middle">&lt;/&gt;</text>
+</svg></div>
+      <h1 class="title" id="title" aria-label="Developer"></h1>
+    </div>
+
+    <div class="slide s2" id="slide2" aria-hidden="true">
+      <h2 class="about-t" id="aboutT"><span>About</span><span>me</span></h2>
+      <ul class="chips"><li id="role1">Web &amp; Mobile Developer</li><li id="role2">Cybersecurity • Networking</li></ul>
+      <a class="more" href="#about"><span data-i18n="more">Read more</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v11M3 8.5 8 13.5l5-5"/></svg></a>
+      <div class="arch" role="img" aria-label="Portrait of Cheikh Tidiane Mbow, based in Dakar">
+        <span class="arch-k" data-i18n="basedIn">Based in</span>
+        <span class="arch-c" data-i18n="basedCity">Dakar, Senegal</span>
+        <span class="arch-ph"></span>
+      </div>
+    </div>
+
+    <nav class="side" aria-label="Slides">
+      <div class="pager">
+        <button type="button" data-s="1" aria-current="true" aria-label="Slide 1">01</button>
+        <i class="pg-line" aria-hidden="true"></i>
+        <button type="button" data-s="2" aria-label="Slide 2">02</button>
+      </div>
+    </nav>
+
+    <div class="contact">
+      <div class="soc">
+        <a href="https://linkedin.com/in/cheikh-tidiane-mbow20066034b" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1-.02 5 2.5 2.5 0 0 1 .02-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.84-2 3.8-2 4.06 0 4.8 2.67 4.8 6.14v5.76h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.32-1.96 2.69v5.19h-4z"/></svg>
+        </a>
+        <a href="https://github.com/Tidiane2003" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.6.07-.6 1-.07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.9.83.09-.64.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a href="https://wa.me/221789229873" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2.1-1-1 .9c-1-.4-1.9-1.3-2.3-2.3l.9-1-1-2.1z" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="mailto:mbowtidiane013@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
+        </a>
+        <button class="share" type="button" id="shareBtn"><span data-i18n="share">Share</span></button>
+      </div>
+    </div>
+
+    <div class="menu" id="menu" hidden role="dialog" aria-label="Menu">
+      <button class="menu-close" type="button" id="menuClose" aria-label="Close"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 3l14 14M17 3 3 17"/></svg></button>
+      <nav id="menuList"></nav>
+    </div>
+  </section>
+
+  <section class="blk" id="about">
+    <h2 class="h2"><i></i><span data-i18n="hAbout">About</span></h2>
+    <div class="grid2">
+      <div>
+        <p class="lead" id="aboutLead"></p>
+      </div>
+      <div>
+        <p class="eyebrow" data-i18n="leadT">Leadership &amp; volunteering</p>
+        <ul class="plain" id="leadList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="skills">
+    <h2 class="h2"><i></i><span data-i18n="hSkills">Skills</span></h2>
+    <div class="skills" id="skillGrid"></div>
+  </section>
+
+  <section class="blk" id="projects">
+    <h2 class="h2"><i></i><span data-i18n="hProjects">Projects</span></h2>
+    <div class="projects" id="projGrid"></div>
+  </section>
+
+  <section class="blk">
+    <div class="grid2">
+      <div id="experience">
+        <h2 class="h2"><i></i><span data-i18n="hExp">Experience</span></h2>
+        <ul class="tl" id="expList"></ul>
+      </div>
+      <div id="education">
+        <h2 class="h2"><i></i><span data-i18n="hEdu">Education</span></h2>
+        <ul class="tl" id="eduList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="contact">
+    <h2 class="huge"><span data-i18n="hContact">Let's talk</span><i></i></h2>
+    <div class="grid2">
+      <div>
+        <div class="rows">
+          <div class="row"><span class="k" data-i18n="emailL2">Email</span><span class="v" id="vEmail">mbowtidiane013@gmail.com</span><button class="mini" type="button" data-copy="mbowtidiane013@gmail.com"><span data-i18n="copy">Copy</span></button></div>
+          <div class="row"><span class="k" data-i18n="phoneL">Phone</span><span class="v" id="vPhone">+221 78 922 98 73</span><button class="mini" type="button" data-copy="+221 78 922 98 73"><span data-i18n="copy">Copy</span></button></div>
+          <div class="row"><span class="k" data-i18n="siteL">Portfolio</span><span class="v" id="vSite">portfoliopersonnel.netlify.app</span><button class="mini" type="button" data-copy="https://portfoliopersonnel.netlify.app"><span data-i18n="copy">Copy</span></button></div>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://linkedin.com/in/cheikh-tidiane-mbow20066034b" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/Tidiane2003" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://wa.me/221789229873" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div class="cv">
+          <p class="eyebrow" data-i18n="cvT">Download my CV</p>
+          <div class="links">
+            <a class="btn cv-btn" href="CV_Cheikh_Tidiane_Mbow_FR.pdf" download><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8.5M4 7.5l4 4 4-4M2.5 14h11"/></svg>CV · Français</a>
+            <a class="btn cv-btn" href="CV_Cheikh_Tidiane_Mbow_EN.pdf" download><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8.5M4 7.5l4 4 4-4M2.5 14h11"/></svg>CV · English</a>
+          </div>
+        </div>
+      </div>
+      <form class="form" id="form" novalidate>
+        <div class="field"><label for="fName" data-i18n="fName">Name</label><input id="fName" name="name" type="text" autocomplete="name"></div>
+        <div class="field"><label for="fEmail" data-i18n="fEmail">Your email</label><input id="fEmail" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="fMsg" data-i18n="fMsg">Message</label><textarea id="fMsg" name="message" rows="4"></textarea></div>
+        <div class="actions">
+          <a class="btn primary" id="mailGo" href="mailto:mbowtidiane013@gmail.com" data-i18n="fOpen">Open in email app</a>
+          <button class="btn" type="button" id="copyMsg" data-i18n="fCopy">Copy message</button>
+        </div>
+        <p class="hint" id="fHint"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© 2026 Cheikh Tidiane Mbow</span>
+    <span data-i18n="addressVal">Dakar, Senegal</span>
+  </footer>
+</main>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle"></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script>
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var EMAIL = "mbowtidiane013@gmail.com";
+  var SITE = "https://portfoliopersonnel.netlify.app";
+  var card = $("#home");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var D = {
+    en: {
+      devWord: "Developer", lines: ["DE", "VEL", "OP", "ER"],
+      hire: "Hire me", address: "Address:", addressVal: "Dakar, Senegal", emailL: "Email:", share: "Share",
+      shareDone: "Portfolio link copied", shareFail: "Copy this link: " + SITE,
+      slideNames: ["Home", "About"], basedIn: "Based in", basedCity: "Dakar, Senegal",
+      aboutL: ["About", "me"], role1: "Web & Mobile Developer", role2: "Cybersecurity • Networking",
+      intro: "To design modern, innovative and secure digital experiences through web and mobile development, building on a strong foundation in cybersecurity and networking, in order to create high-impact, creative technology projects in the digital and entrepreneurial space.",
+      menu: [["home", "Home"], ["about", "About"], ["skills", "Skills"], ["projects", "Projects"], ["experience", "Experience"], ["education", "Education"], ["contact", "Contact"]],
+      hAbout: "About", hSkills: "Skills", hProjects: "Projects", hExp: "Experience", hEdu: "Education", hContact: "Let's talk",
+      leadT: "Leadership & volunteering",
+      lead: [
+        "Digital leadership: independent creation and management of innovative web projects, with a strong ability to turn creative ideas into professional solutions.",
+        "Collaboration & engagement: involvement in creative and digital projects, with an interest in knowledge sharing and digital innovation."
+      ],
+      skills: [
+        ["Web development", ["HTML5", "CSS3", "JavaScript", "React.js", "Next.js", "Node.js", "Express.js", "Responsive Design"]],
+        ["Mobile development", ["Dart", "Flutter", "React Native"]],
+        ["Databases & tools", ["Firebase", "MongoDB", "PostgreSQL", "Git / GitHub", "Docker"]],
+        ["Design", ["Figma", "UI/UX"]],
+        ["Cybersecurity", ["Cryptography (SHA-256, AES, RSA)", "HTTPS/TLS", "WebAuthn", "PIN code", "Brute-force protection", "Industrial systems (ICS/OT) security"]],
+        ["Networking", ["Cisco Packet Tracer", "HTTP/HTTPS protocols"]]
+      ],
+      details: "Details", close: "Close",
+      projects: [
+        { id: "quotes", demo: "demos/quotes.html", meta: "2026 · Seny Mbow Company", name: "Quotes & Invoices Application", sum: "Web management app for clients, quotes converted into invoices, VAT and payment tracking.", tags: ["WebAuthn", "PWA", "PDF"],
+          bullets: [
+            "Web management application: clients, quotes converted into invoices, VAT, payment tracking and automatic reminders.",
+            "Printable PDF documents with amount in words and optional stamp and signature.",
+            "Multi-user accounts (administrator, employees), access-key and fingerprint authentication (WebAuthn), activity log, automatic backups.",
+            "Installable PWA with offline use and synchronization between devices (Netlify Functions).",
+            "Also: monthly summary, employee and salary tracking, partner companies, document import with OCR."
+          ] },
+        { id: "cyberart", demo: "demos/cyberart.html", meta: "2026 · Personal project", name: "CyberArt Platform", sum: "Interactive cybersecurity learning platform with 8 modules, in French.", tags: ["Web Crypto API", "HTTPS/TLS", "8 modules"],
+          bullets: [
+            "Interactive cybersecurity learning platform with 8 modules (in French): CIA triad, authentication, hashing, symmetric and asymmetric encryption, HTTPS/TLS.",
+            "Hands-on cryptography demos (Web Crypto API) and a PDF cybersecurity course."
+          ] },
+        { id: "cinema", demo: "demos/cinema.html", meta: "Digital projects", name: "Cinematic portfolio", sum: "Professional portfolio with interactive project windows.", tags: ["Portfolio", "UI/UX"],
+          bullets: [
+            "Professional portfolios and web platforms, including a cinematic portfolio with interactive project windows.",
+            "Independent management of digital projects, from design to deployment."
+          ] }
+      ],
+      exp: [
+        ["2026", "Developer: Quotes & Invoices Application", "Seny Mbow Company", "Web management app with multi-user accounts, PDF documents and WebAuthn authentication."],
+        ["2026", "Creator of the CyberArt platform", "Personal project", "Interactive cybersecurity learning platform with 8 modules and hands-on cryptography demos."],
+        ["Personal projects", "Web & Mobile Developer", "", "Modern web and mobile applications, a Node.js/Express web server, full-stack projects and UI/UX."],
+        ["Digital projects", "Digital project creator", "", "Professional portfolios and web platforms, managed independently from design to deployment."]
+      ],
+      edu: [
+        ["2023 – 2025", "Associate degree (Bac+2)", "MIT University of Dakar", ""],
+        ["May 2025", "Web Development Certification", "Gomycode Dakar", ""],
+        ["March 2025", "IT and Systems Certification", "Force N", ""],
+        ["July 25, 2022", "Baccalauréat", "Institution Marc Perrot", ""]
+      ],
+      emailL2: "Email", phoneL: "Phone", siteL: "Portfolio", cvT: "Download my CV", more: "Read more", codeL: "Source code", demoL: "Live demo", copy: "Copy", copied: "Copied", copyFail: "Select and copy it manually",
+      fName: "Name", fEmail: "Your email", fMsg: "Message", fOpen: "Open in email app", fCopy: "Copy message",
+      fHint: "If your email app does not open, copy the message and send it to " + EMAIL + ".",
+      subject: "Portfolio contact", to: "To", subj: "Subject"
+    },
+    fr: {
+      devWord: "Développeur", lines: ["DÉ", "VE", "LOP", "PEUR"],
+      hire: "Me recruter", address: "Adresse :", addressVal: "Dakar, Sénégal", emailL: "E-mail :", share: "Partager",
+      shareDone: "Lien du portfolio copié", shareFail: "Copiez ce lien : " + SITE,
+      slideNames: ["Accueil", "À propos"], basedIn: "Basé à", basedCity: "Dakar, Sénégal",
+      aboutL: ["À propos", "de moi"], role1: "Développeur Web & Mobile", role2: "Cybersécurité • Réseaux",
+      intro: "Concevoir des expériences digitales modernes, innovantes et sécurisées à travers le développement web et mobile, en m'appuyant sur des bases solides en cybersécurité et en réseaux, pour construire des projets technologiques créatifs à fort impact dans l'univers numérique et entrepreneurial.",
+      menu: [["home", "Accueil"], ["about", "À propos"], ["skills", "Compétences"], ["projects", "Projets"], ["experience", "Expérience"], ["education", "Formation"], ["contact", "Contact"]],
+      hAbout: "À propos", hSkills: "Compétences", hProjects: "Projets", hExp: "Expérience", hEdu: "Formation", hContact: "Parlons-en",
+      leadT: "Leadership & bénévolat",
+      lead: [
+        "Leadership digital : création et gestion autonome de projets web innovants, avec une forte capacité à transformer des idées créatives en solutions professionnelles.",
+        "Collaboration & engagement : participation à des projets créatifs et numériques, intérêt pour le partage de connaissances et l'innovation digitale."
+      ],
+      skills: [
+        ["Développement web", ["HTML5", "CSS3", "JavaScript", "React.js", "Next.js", "Node.js", "Express.js", "Responsive Design"]],
+        ["Développement mobile", ["Dart", "Flutter", "React Native"]],
+        ["Bases de données & outils", ["Firebase", "MongoDB", "PostgreSQL", "Git / GitHub", "Docker"]],
+        ["Design", ["Figma", "UI/UX"]],
+        ["Cybersécurité", ["Cryptographie (SHA-256, AES, RSA)", "HTTPS/TLS", "WebAuthn", "Code PIN", "Protection force brute", "Sécurité des systèmes ICS/OT"]],
+        ["Réseaux", ["Cisco Packet Tracer", "Protocoles HTTP/HTTPS"]]
+      ],
+      details: "Détails", close: "Fermer",
+      projects: [
+        { id: "quotes", demo: "demos/quotes.html", meta: "2026 · Entreprise Seny Mbow", name: "Application Devis & Factures", sum: "Application web de gestion : clients, devis convertis en factures, TVA et suivi des paiements.", tags: ["WebAuthn", "PWA", "PDF"],
+          bullets: [
+            "Application web de gestion : clients, devis convertis en factures, TVA, suivi des paiements et relances automatiques.",
+            "Documents imprimables en PDF avec montant en lettres, cachet et signature optionnels.",
+            "Comptes multi-utilisateurs (administrateur, employés), authentification par clé d'accès et empreinte digitale (WebAuthn), journal d'activité, sauvegardes automatiques.",
+            "Application installable (PWA), utilisable hors ligne, synchronisée entre appareils (Netlify Functions).",
+            "Aussi : récapitulatif mensuel, suivi des employés et salaires, entreprises partenaires, import de documents par OCR."
+          ] },
+        { id: "cyberart", demo: "demos/cyberart.html", meta: "2026 · Projet personnel", name: "Plateforme CyberArt", sum: "Plateforme interactive d'apprentissage de la cybersécurité en 8 modules, en français.", tags: ["Web Crypto API", "HTTPS/TLS", "8 modules"],
+          bullets: [
+            "Plateforme interactive d'apprentissage de la cybersécurité en 8 modules (français) : triade CIA, authentification, hachage, chiffrement symétrique et asymétrique, HTTPS/TLS.",
+            "Démonstrations pratiques de cryptographie (Web Crypto API) et cours PDF de cybersécurité."
+          ] },
+        { id: "cinema", demo: "demos/cinema.html", meta: "Projets numériques", name: "Portfolio cinématographique", sum: "Portfolio professionnel avec fenêtres de projets interactives.", tags: ["Portfolio", "UI/UX"],
+          bullets: [
+            "Portfolios et plateformes web professionnelles, dont un portfolio cinématographique avec fenêtres de projets interactives.",
+            "Gestion autonome de projets numériques, de la conception au déploiement."
+          ] }
+      ],
+      exp: [
+        ["2026", "Développeur : Application Devis & Factures", "Entreprise Seny Mbow", "Application web de gestion avec comptes multi-utilisateurs, documents PDF et authentification WebAuthn."],
+        ["2026", "Créateur de la plateforme CyberArt", "Projet personnel", "Plateforme interactive d'apprentissage de la cybersécurité en 8 modules et démonstrations de cryptographie."],
+        ["Projets personnels", "Développeur Web & Mobile", "", "Applications web et mobiles modernes, serveur web Node.js/Express, projets full stack et UI/UX."],
+        ["Projets numériques", "Créateur de projets digitaux", "", "Portfolios et plateformes web professionnelles, gérés de façon autonome de la conception au déploiement."]
+      ],
+      edu: [
+        ["2023 – 2025", "Bac+2", "MIT Université de Dakar", ""],
+        ["Mai 2025", "Certification en développement web", "Gomycode Dakar", ""],
+        ["Mars 2025", "Certification en informatique et système", "Force N", ""],
+        ["25 juillet 2022", "Baccalauréat", "Institution Marc Perrot", ""]
+      ],
+      emailL2: "E-mail", phoneL: "Téléphone", siteL: "Portfolio", cvT: "Télécharger mon CV", more: "En savoir plus", codeL: "Code source", demoL: "Démo en ligne", copy: "Copier", copied: "Copié", copyFail: "Sélectionnez et copiez manuellement",
+      fName: "Nom", fEmail: "Votre e-mail", fMsg: "Message", fOpen: "Ouvrir dans l'app e-mail", fCopy: "Copier le message",
+      fHint: "Si votre application e-mail ne s'ouvre pas, copiez le message et envoyez-le à " + EMAIL + ".",
+      subject: "Contact portfolio", to: "À", subj: "Objet"
+    }
+  };
+
+  var lang = "en";
+  try { lang = localStorage.getItem("ctm-lang") || ""; } catch (e) {}
+  if (lang !== "en" && lang !== "fr") { lang = String(navigator.language || "en").toLowerCase().indexOf("fr") === 0 ? "fr" : "en"; }
+
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+
+  /* ---- toast / copy ---- */
+  var toastEl = $("#toast"), toastT;
+  function toast(msg) {
+    toastEl.textContent = msg; toastEl.hidden = false;
+    clearTimeout(toastT); toastT = setTimeout(function () { toastEl.hidden = true; }, 2600);
+  }
+  function copyText(t) {
+    var fallback = function () {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = t; ta.setAttribute("readonly", "");
+        ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+        document.body.appendChild(ta); ta.select();
+        var ok = document.execCommand("copy"); ta.remove(); return ok;
+      } catch (e) { return false; }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(t).then(function () { return true; }, function () { return fallback(); });
+    }
+    return Promise.resolve(fallback());
+  }
+
+  /* ---- render ---- */
+  function renderTitle() {
+    var d = D[lang], h = $("#title");
+    h.setAttribute("aria-label", d.devWord);
+    h.innerHTML = d.lines.map(function (t, i) {
+      return '<span class="ln l' + (i + 1) + '" aria-hidden="true">' + (i === 2 ? '<i class="sq"></i>' : "") + '<span class="t" style="--i:' + i + '">' + esc(t) + "</span></span>";
+    }).join("") + '<span class="sigwrap" aria-hidden="true"><span class="sig">Cheikh Tidiane</span></span>';
+  }
+  function renderMenu() {
+    $("#menuList").innerHTML = D[lang].menu.map(function (m) {
+      return '<button type="button" class="mi" data-go="' + m[0] + '">' + esc(m[1]) + "</button>";
+    }).join("");
+  }
+  function renderLists() {
+    var d = D[lang];
+    $("#skillGrid").innerHTML = d.skills.map(function (g) {
+      return '<div class="sk"><h3>' + esc(g[0]) + "</h3><ul>" + g[1].map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ul></div>";
+    }).join("");
+    $("#projGrid").innerHTML = d.projects.map(function (p) {
+      return '<article class="win"><div class="win-bar"><i></i><i></i><i></i><span>' + esc(p.id) + '.app</span></div><div class="win-body"><p class="win-meta">' + esc(p.meta) + "</p><h3>" + esc(p.name) + '</h3><p class="sum">' + esc(p.sum) + '</p><ul class="tags">' + p.tags.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + '</ul><div class="card-actions"><a class="btn primary" href="' + esc(p.demo) + '?lang=' + lang + '">' + esc(d.demoL) + '</a><button class="btn" type="button" data-open="' + p.id + '">' + esc(d.details) + "</button></div></div></article>";
+    }).join("");
+    var tl = function (arr) {
+      return arr.map(function (e) {
+        return '<li><p class="when">' + esc(e[0]) + "</p><h3>" + esc(e[1]) + "</h3>" + (e[2] ? '<p class="org">' + esc(e[2]) + "</p>" : "") + (e[3] ? '<p class="desc">' + esc(e[3]) + "</p>" : "") + "</li>";
+      }).join("");
+    };
+    $("#expList").innerHTML = tl(d.exp);
+    $("#eduList").innerHTML = tl(d.edu);
+    $("#leadList").innerHTML = d.lead.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("");
+  }
+  function setSlideName() { var e = $("#slideName"); if (e) e.textContent = D[lang].slideNames[Number(card.dataset.slide) - 1]; }
+  function applyLang() {
+    var d = D[lang];
+    card.dataset.lang = lang;
+    document.documentElement.lang = lang;
+    $$("[data-i18n]").forEach(function (el) { var v = d[el.getAttribute("data-i18n")]; if (typeof v === "string") el.textContent = v; });
+    $$(".lang button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.l === lang)); });
+    $("#aboutT").innerHTML = "<span>" + esc(d.aboutL[0]) + "</span><span>" + esc(d.aboutL[1]) + "</span>";
+      $("#aboutLead").textContent = d.intro;
+    $("#role1").textContent = d.role1;
+    $("#role2").textContent = d.role2;
+    $("#fHint").textContent = d.fHint;
+    $("#menuBtn").setAttribute("aria-label", lang === "fr" ? "Menu" : "Menu");
+    $("#menuClose").setAttribute("aria-label", d.close);
+    renderTitle(); renderMenu(); renderLists(); setSlideName(); updateMail();
+    if (!$("#modal").hidden) { closeModal(true); }
+  }
+  function setLang(l) {
+    lang = l;
+    try { localStorage.setItem("ctm-lang", l); } catch (e) {}
+    applyLang();
+  }
+
+  /* ---- slides ---- */
+  function setSlide(n) {
+    card.dataset.slide = String(n);
+    $("#slide1").setAttribute("aria-hidden", String(n !== 1));
+    $("#slide2").setAttribute("aria-hidden", String(n !== 2));
+    $$(".pager button").forEach(function (b) { b.setAttribute("aria-current", String(Number(b.dataset.s) === n)); });
+    setSlideName();
+  }
+  $$(".pager button").forEach(function (b) { b.addEventListener("click", function () { setSlide(Number(b.dataset.s)); }); });
+
+  /* ---- navigation ---- */
+  function goTo(id) {
+    var beh = reduce ? "auto" : "smooth";
+    if (id === "home") { setSlide(1); window.scrollTo({ top: 0, behavior: beh }); return; }
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: beh, block: "start" });
+  }
+  var menu = $("#menu"), menuBtn = $("#menuBtn");
+  function openMenu() { menu.hidden = false; $("#menuClose").focus(); }
+  function closeMenu() { menu.hidden = true; menuBtn.focus(); }
+  menuBtn.addEventListener("click", openMenu);
+  $("#menuClose").addEventListener("click", closeMenu);
+  menu.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-go]");
+    if (!b) return;
+    menu.hidden = true; goTo(b.getAttribute("data-go"));
+  });
+  $("#hireBtn").addEventListener("click", function () { goTo("contact"); });
+  $$(".lang button").forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.l); }); });
+
+  /* ---- share + copy buttons ---- */
+  $("#shareBtn").addEventListener("click", function () {
+    copyText(SITE).then(function (ok) { toast(ok ? D[lang].shareDone : D[lang].shareFail); });
+  });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-copy]");
+    if (!b) return;
+    copyText(b.getAttribute("data-copy")).then(function (ok) { toast(ok ? D[lang].copied : D[lang].copyFail); });
+  });
+  /* ---- project modal ---- */
+  function projLinks(p) {
+    var h = "";
+    if (p.repo) h += '<a class="btn" href="' + esc(p.repo) + '" target="_blank" rel="noopener">' + esc(D[lang].codeL) + "</a>";
+    if (p.demo) h += '<a class="btn primary" href="' + esc(p.demo) + '?lang=' + lang + '">' + esc(D[lang].demoL) + "</a>";
+    return h ? '<div class="plinks">' + h + "</div>" : "";
+  }
+  var modal = $("#modal"), lastFocus = null, openId = null;
+  function openModal(id) {
+    var p = D[lang].projects.filter(function (x) { return x.id === id; })[0];
+    if (!p) return;
+    lastFocus = document.activeElement; openId = id;
+    modal.innerHTML = '<div class="win"><div class="win-bar"><i></i><i></i><i></i><span>' + esc(p.id) + '.app</span><button class="x" type="button" id="mClose" aria-label="' + esc(D[lang].close) + '"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14"/></svg></button></div><div class="win-body"><p class="win-meta">' + esc(p.meta) + '</p><h3 id="mTitle">' + esc(p.name) + '</h3><ul class="plain">' + p.bullets.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + '</ul><ul class="tags">' + p.tags.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" + projLinks(p) + "</div></div>";
+    modal.hidden = false;
+    document.body.classList.add("locked");
+    $("#mClose").focus();
+  }
+  function closeModal(silent) {
+    modal.hidden = true; modal.innerHTML = ""; openId = null;
+    document.body.classList.remove("locked");
+    if (!silent && lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+  }
+  document.addEventListener("click", function (e) {
+    var o = e.target.closest("[data-open]");
+    if (o) { openModal(o.getAttribute("data-open")); return; }
+    if (e.target === modal || e.target.closest("#mClose")) closeModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Tab") {
+      var box = !modal.hidden ? modal : (!menu.hidden ? menu : null);
+      if (box) {
+        var f = $$("a[href], button", box), first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+      return;
+    }
+    if (e.key !== "Escape") return;
+    if (!modal.hidden) closeModal(); else if (!menu.hidden) closeMenu();
+  });
+
+  /* ---- contact form ---- */
+  function buildMsg() {
+    var d = D[lang], n = $("#fName").value.trim(), em = $("#fEmail").value.trim(), m = $("#fMsg").value.trim();
+    var sig = n ? "\n\n" + n + (em ? " <" + em + ">" : "") : (em ? "\n\n" + em : "");
+    return { subject: d.subject, body: m + sig };
+  }
+  function updateMail() {
+    var m = buildMsg();
+    $("#mailGo").setAttribute("href", "mailto:" + EMAIL + "?subject=" + encodeURIComponent(m.subject) + "&body=" + encodeURIComponent(m.body));
+  }
+  ["fName", "fEmail", "fMsg"].forEach(function (id) { $("#" + id).addEventListener("input", updateMail); });
+  $("#form").addEventListener("submit", function (e) { e.preventDefault(); });
+  $("#copyMsg").addEventListener("click", function () {
+    if (!checkForm()) return;
+    var d = D[lang], m = buildMsg();
+    copyText(d.to + ": " + EMAIL + "\n" + d.subj + ": " + m.subject + "\n\n" + m.body).then(function (ok) { toast(ok ? d.copied : d.copyFail); });
+  });
+
+  /* ---- validation ---- */
+  function checkForm() {
+    var msg = $("#fMsg"), em = $("#fEmail"), bad = null;
+    var emailOk = !em.value.trim() || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
+    em.setAttribute("aria-invalid", String(!emailOk));
+    msg.setAttribute("aria-invalid", String(!msg.value.trim()));
+    if (!msg.value.trim()) bad = [msg, lang === "fr" ? "Écrivez d'abord votre message" : "Write your message first"];
+    else if (!emailOk) bad = [em, lang === "fr" ? "Vérifiez votre adresse e-mail" : "Check your email address"];
+    if (bad) { bad[0].focus(); toast(bad[1]); }
+    return !bad;
+  }
+  $("#mailGo").addEventListener("click", function (e) { if (!checkForm()) e.preventDefault(); });
+
+  /* ---- parallax ---- */
+  if (!reduce) {
+    var raf = 0, px = 0, py = 0;
+    card.addEventListener("pointermove", function (e) {
+      var r = card.getBoundingClientRect();
+      px = ((e.clientX - r.left) / r.width - .5) * 2; py = ((e.clientY - r.top) / r.height - .5) * 2;
+      if (!raf) raf = requestAnimationFrame(function () { raf = 0; card.style.setProperty("--mx", px.toFixed(3)); card.style.setProperty("--my", py.toFixed(3)); });
+    });
+    card.addEventListener("pointerleave", function () { card.style.setProperty("--mx", 0); card.style.setProperty("--my", 0); });
+  }
+
+  applyLang();
+  if (location.hash.length > 1) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+.ca{display:grid;grid-template-columns:240px minmax(0,1fr);gap:14px}@media(max-width:760px){.ca{grid-template-columns:minmax(0,1fr)}}
+.ca aside{display:flex;flex-direction:column;gap:6px}.ca aside button{text-align:left;border-radius:8px}
+progress{width:100%;accent-color:var(--accent)}
+@media print{.top,.tabs,aside,button,.badge{display:none!important}body{background:#fff;color:#000}.box,.mute{background:#fff;color:#000}}
